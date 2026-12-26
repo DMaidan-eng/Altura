@@ -11,7 +11,6 @@ function App() {
       <Hero />
       <Cards />
       <Footer />
-      <h1>"Altura"</h1>
     </div>
   )
 }
