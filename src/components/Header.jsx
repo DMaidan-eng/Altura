@@ -1,21 +1,22 @@
 import Logo from "./Logo"
 import NavBar from "./NavBar"
+import CardWhidget from "./CartWidged"
 
 const Header = () => {
     return (
-        <div className="container my-10">
-            <div className="row">
+        <header className="container my-3">
+            <div className="row alaing-items-center">
                 <div className="col-4">
                     <NavBar />
                 </div>
-                <div className="col-4 alain-content-center">
+                <div className="col-4 text-center">
                     <Logo/> 
                 </div>
-                <div className="col-4">
-
+                <div className="col-4 d-flex justifi-content-end">
+                    <CardWhidget cantidad={cantidad}/>
                 </div>
             </div>
-        </div>
+        </header>
     )
 } 
 

@@ -1,15 +1,21 @@
+import { useState } from "react"
 import "./App.css"
 import Hero from "./components/Hero"
 import Footer from "./components/Footer"
 import Header from "./components/Header"
 import Cards from "./components/Cards"
+import Footer from "./components/Footer"
 
 function App() {
-  return(
+  const [cantidad, setCantidad] = useState(0)
+  const agregarAlCarrito = () => {
+    setCantidad((cantidadActual)=> cantidadActual + 1)
+  }
+return(
     <div>
-      <Header />
+      <Header cantidad={cantidad}/>
       <Hero />
-      <Cards />
+      <Cards onAgregar={agregarAlCarrito}/>
       <Footer />
     </div>
   )

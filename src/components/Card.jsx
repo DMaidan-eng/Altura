@@ -1,11 +1,15 @@
 const Card = ({imagen, titulo, descripcion}) => {
-
     return (
-        <section className="card my-5">
-            <img src={imagen} className="img-fluid" alt={titulo} />
-            <div className="card-body">
+        <section className="card h-100 TextoCards">
+            <img src={imagen} className="card-img-top" alt={titulo} />
+            <div className="card-body d-flex-column">
                 <h4 className="card-title">{titulo}</h4>
-                <p className="card-text">{descripcion}</p>
+                <p className="card-text flex-grow-1">{descripcion}</p>
+                <button
+                type="button"
+                className="btn btn-altura mt-auto alaign-self-center"
+                onClick={() => onAgregar(titulo)}
+                >Lo Quiero</button>
             </div>
         </section>
     )

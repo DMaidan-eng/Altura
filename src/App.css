@@ -1,3 +1,34 @@
 .TextoAltura {
-    color: #670000;
+    color: #771111;
+    font-family: Montserrat;
+    font-weight: 600;
+}
+
+.h2 {
+    color: #771111;
+}
+
+.TextoCards {
+    color: #771111;
+    font-family: sans-serif;
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+.btn-altura {
+    background-color: #771111;
+    border:  1px solid #771111;
+    border-radius: 999px;
+    color: #fff8ee;
+    font-family: Monsserrat, sans-serif;
+    padding: 0.5rem 1.25;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-altura:hover,
+.btn-altura:focus{
+    background-color: #5c0c0d;
+    border-color: #5c0c0d;
+    color:#fff8ee;
+    transform: tranlateY(-1px);
 }
