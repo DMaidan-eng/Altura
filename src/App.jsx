@@ -4,7 +4,6 @@ import Hero from "./components/Hero"
 import Footer from "./components/Footer"
 import Header from "./components/Header"
 import Cards from "./components/Cards"
-import Footer from "./components/Footer"
 
 function App() {
   const [cantidad, setCantidad] = useState(0)
