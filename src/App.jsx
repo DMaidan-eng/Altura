@@ -4,6 +4,7 @@ import Hero from "./components/Hero"
 import Footer from "./components/Footer"
 import Header from "./components/Header"
 import Cards from "./components/Cards"
+import ItemListContainer from "./components/ItemListContainer"
 
 function App() {
   const [cantidad, setCantidad] = useState(0)
@@ -12,11 +13,13 @@ function App() {
   }
 return(
     <div>
-      <Header cantidad={cantidad}/>
+      <Header cantidad={cantidad} />
       <Hero />
-      <Cards onAgregar={agregarAlCarrito}/>
+      <ItemListContainer greeting="¡Bienvenido a Altura! Elegí el calzado perfecto para vos." />
+      <Cards onAgregar={agregarAlCarrito} />
       <Footer />
     </div>
+
   )
 }
 

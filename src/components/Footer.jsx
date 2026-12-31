@@ -1,7 +1,7 @@
 const Footer = () => {
     const estilo = {color:"white", backgroundColor:"black"}
     return (
-        <div className="container-fluid my-5 py.4" style={estilo}>
+        <div className="container-fluid mt-5 py-4" style={estilo}>
             <div className="container">
                 <div className="col">
                     <hr />

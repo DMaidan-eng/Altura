@@ -4,7 +4,7 @@ const Cards = ({onAgregar}) => {
     return(
         <div className="container my-5 cards-section">
             <div className="row g-4 justify-content-center">
-                <div className= "col-6">
+                <div className="col-12 col-md-6">
                     <Card
                     imagen={"images/Stiletto-Vera.jpeg"} 
                     titulo={"Stiletto Vera"} 
@@ -12,7 +12,7 @@ const Cards = ({onAgregar}) => {
                     onAgregar={onAgregar}
                     />
                 </div>
-                <div className= "col-6">
+                <div className="col-12 col-md-6">
                     <Card
                         imagen={"images/Mue-Noe.jpeg"} 
                         titulo={"Mue Noa"} 
@@ -20,7 +20,7 @@ const Cards = ({onAgregar}) => {
                         onAgregar={onAgregar}
                     />
                 </div>
-                <div className= "col-6">
+                <div className="col-12 col-md-6">
                     <Card
                         imagen={"images/Sandalia-Celeste.jpeg"} 
                         titulo= {"Sandalia Celeste"} 
@@ -28,7 +28,7 @@ const Cards = ({onAgregar}) => {
                         onAgregar={onAgregar}
                     />
                 </div>
-                <div className= "col-6">
+                <div className="col-12 col-md-6">
                     <Card
                         imagen={"images/Botin-Mara.jpeg"} 
                         titulo={"Bota Mara"} 

@@ -20,8 +20,8 @@
     border:  1px solid #771111;
     border-radius: 999px;
     color: #fff8ee;
-    font-family: Monsserrat, sans-serif;
-    padding: 0.5rem 1.25;
+    font-family: Montserrat, sans-serif;
+    padding: 0.5rem 1.25rem;
     transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -30,5 +30,29 @@
     background-color: #5c0c0d;
     border-color: #5c0c0d;
     color:#fff8ee;
-    transform: tranlateY(-1px);
+    transform: translateY(-1px);
+}
+
+.navbar-altura {
+    background-color: antiquewhite;
+    border-radius: 999px;
+    padding: 0.35rem 0.75rem;
+    box-shadow: 0 2px 6px rgba(119, 17, 17, 0.15);
+}
+
+.navbar-altura .nav-link {
+    color: #771111;
+    font-family: Montserrat, sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-altura .nav-link:hover,
+.navbar-altura .nav-link:focus,
+.navbar-altura .nav-link.active {
+    background-color: #771111;
+    color: #fff8ee;
 }

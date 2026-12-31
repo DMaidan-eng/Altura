@@ -1,23 +1,20 @@
 import Logo from "./Logo"
 import NavBar from "./NavBar"
-import CardWhidget from "./CartWidget"
 
-const Header = ({cantidad}) => {
+const Header = ({ cantidad }) => {
     return (
         <header className="container my-3">
-            <div className="row aling-items-center">
-                <div className="col-4">
-                    <NavBar />
-                </div>
+            <div className="row align-items-center">
                 <div className="col-4 text-center">
-                    <Logo/> 
+                    <Logo />
                 </div>
-                <div className="col-4 d-flex justify-content-end">
-                    <CardWhidget cantidad={cantidad}/>
+                <div className="col-8">
+                    <NavBar cantidad={cantidad} />
                 </div>
             </div>
         </header>
     )
-} 
+}
+
 
 export default Header
